@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Codebreaker Duel: Ultimate Edition</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>🎮 Codebreaker Duel</h1>
+  <div id="scoreboard">
+    <span>Player Wins: <span id="playerWins">0</span></span>
+    <span>AI Wins: <span id="aiWins">0</span></span>
+  </div>
+
+  <div id="game">
+    <div class="player" id="player">
+      <h2>You</h2>
+      <div class="guess-row" id="player-guess"></div>
+      <button onclick="submitGuess()">Submit Guess</button>
+      <button onclick="sabotage()">Sabotage</button>
+      <div class="feedback" id="player-feedback"></div>
+    </div>
+
+    <div class="peg-palette">
+      <h3>Drag Pegs</h3>
+      <div id="palette"></div>
+    </div>
+  </div>
+
+  <div id="winScreen" class="hidden">
+    <h2 id="winnerText"></h2>
+    <button onclick="restartGame()">Play Again</button>
+  </div>
+
+  <audio id="clickSound" src="https://assets.mixkit.co/sfx/download/mixkit-click-1127.wav"></audio>
+  <audio id="winSound" src="https://assets.mixkit.co/sfx/download/mixkit-game-level-completed-2059.wav"></audio>
+  <audio id="boomSound" src="https://assets.mixkit.co/sfx/download/mixkit-explosion-1709.wav"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
